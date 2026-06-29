@@ -1,0 +1,15 @@
+{
+  "name": "ccai-web-widget",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Acme marketing-site support chat widget powered by the Google CCAI Platform Web SDK",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
