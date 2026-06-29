@@ -1,0 +1,21 @@
+{
+  "name": "tls-upstream-proxy",
+  "version": "1.4.2",
+  "private": true,
+  "description": "Forwards settlement requests to partner banks over mutual TLS",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": "26.3.0"
+  },
+  "dependencies": {
+    "fastify": "^5.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
