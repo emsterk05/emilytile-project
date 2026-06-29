@@ -1,0 +1,4 @@
+fastapi==0.118.0
+uvicorn==0.34.0
+pydantic==2.11.0
+bedrock-agentcore==1.6.0
