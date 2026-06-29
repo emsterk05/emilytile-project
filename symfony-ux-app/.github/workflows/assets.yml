@@ -1,0 +1,27 @@
+name: Build storefront assets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          tools: composer:v2
+
+      - name: Install dependencies
+        run: make install
+
+      - name: Sync UI components from the Acme kit
+        run: make ui-sync
+
+      - name: Compile assets
+        run: php bin/console asset-map:compile
